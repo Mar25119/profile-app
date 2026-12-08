@@ -1,5 +1,3 @@
-# 📘 README.md
-
 ```markdown
 # Profile App — Личный кабинет на React
 
@@ -80,6 +78,11 @@ npm run build
 
 ## Скриншоты
 
+<img width="1894" height="830" alt="image" src="https://github.com/user-attachments/assets/8efadafc-65dc-435d-ae61-c352b1f0e2e0" />
+
+<img width="1049" height="396" alt="image" src="https://github.com/user-attachments/assets/ec7c9947-dad7-45d4-b234-85712ce10519" />
+
+<img width="351" height="182" alt="image" src="https://github.com/user-attachments/assets/82838619-891f-4714-8b70-eb939882d4e9" />
 
 
 ```
